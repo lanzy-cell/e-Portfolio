@@ -7,7 +7,7 @@ Computer Science Student
 Just a student who want to study further and help change the world
 
 * 🌍  I'm based in Muar , Johor
-* 🖥️  See my portfolio at [My Portfolio](http://www.linkedin.com/in/adlan-hud-47b445345?utm_source=share_via&utm_content=profile&utm_medium=member_ios)
+* 🖥️  See my portfolio at [My Linkedln Profile](http://www.linkedin.com/in/adlan-hud-47b445345?utm_source=share_via&utm_content=profile&utm_medium=member_ios)
 * ✉️  You can contact me at [muhammadadlanhud@graduate.utm.my](mailto:muhammadadlanhud@graduate.utm.my)
 * 🧠  I'm currently learning on Computer Science subjects
 * 👥  I'm looking to collaborate on any industry who willing to take a hardworking person
